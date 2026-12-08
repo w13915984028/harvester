@@ -10,7 +10,7 @@ replace (
 	github.com/docker/docker => github.com/docker/docker v25.0.6+incompatible // oras dep requires a replace is set
 	github.com/gin-gonic/gin => github.com/gin-gonic/gin v1.9.1
 	github.com/google/gnostic-models => github.com/google/gnostic-models v0.7.1
-	github.com/harvester/harvester-network-controller => github.com/harvester/harvester-network-controller v1.10.0-rc4
+	github.com/harvester/harvester-network-controller => github.com/w13915984028/network-controller-harvester v0.0.0-20261208111423-bf073a6206ce
 	github.com/nsf/termbox-go => github.com/Harvester/termbox-go v1.1.1-0.20210318083914-8ab92204a400
 	github.com/opencontainers/runc => github.com/opencontainers/runc v1.1.14
 	github.com/openshift/api => github.com/openshift/api v0.0.0-20191219222812-2987a591a72c
